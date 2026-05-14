@@ -1,0 +1,21 @@
+order_id,customer_name,product,category,quantity,price,total_amount,order_date,city,payment_mode
+1001,Ravi,Laptop,Electronics,1,55000,55000,2026-01-01,Hyderabad,Credit Card
+1002,Sneha,Mobile,Electronics,1,22000,22000,2026-01-01,Bangalore,UPI
+1003,Arjun,Keyboard,Accessories,2,1200,2400,2026-01-02,Chennai,Cash
+1004,Priya,Monitor,Electronics,1,15000,15000,2026-01-02,Delhi,Debit Card
+1005,Kiran,Mouse,Accessories,3,700,2100,2026-01-03,Mumbai,UPI
+1006,Anjali,Tablet,Electronics,1,18000,18000,2026-01-03,Pune,Credit Card
+1007,Rahul,Printer,Electronics,1,8500,8500,2026-01-04,Hyderabad,Cash
+1008,Meena,Headphones,Accessories,2,2500,5000,2026-01-04,Bangalore,UPI
+1009,Vikram,Camera,Electronics,1,42000,42000,2026-01-05,Chennai,Credit Card
+1010,Divya,Smart Watch,Electronics,1,9000,9000,2026-01-05,Delhi,Debit Card
+1011,Suresh,Laptop,Electronics,1,60000,60000,2026-01-06,Mumbai,UPI
+1012,Kavya,Mobile,Electronics,2,21000,42000,2026-01-06,Pune,Credit Card
+1013,Manoj,Keyboard,Accessories,1,1500,1500,2026-01-07,Hyderabad,Cash
+1014,Pooja,Monitor,Electronics,2,14000,28000,2026-01-07,Bangalore,Debit Card
+1015,Akhil,Mouse,Accessories,5,650,3250,2026-01-08,Chennai,UPI
+1016,Nisha,Tablet,Electronics,1,20000,20000,2026-01-08,Delhi,Credit Card
+1017,Varun,Printer,Electronics,1,9200,9200,2026-01-09,Mumbai,Cash
+1018,Deepa,Headphones,Accessories,3,2200,6600,2026-01-09,Pune,UPI
+1019,Rakesh,Camera,Electronics,1,38000,38000,2026-01-10,Hyderabad,Credit Card
+1020,Swathi,Smart Watch,Electronics,2,8500,17000,2026-01-10,Bangalore,Debit Card
